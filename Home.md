@@ -1,1 +1,1 @@
-Welcome to the overwatch-stat wiki!
+Welcome to the `overwatch-stat` wiki!
